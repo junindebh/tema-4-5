@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo de Adivinhação</title>
+</head>
+<body>
+
+    <h1>Jogo: Adivinhe o Número</h1>
+    <p>Tente adivinhar o número secreto entre 1 e 10. Você tem 3 chances!</p>
+
+    <input type="number" id="chute" placeholder="Número (1-10)">
+    
+    <button id="btn-jogar" onclick="verificarChute()">Tentar!</button>
+    <button onclick="reiniciarJogo()">Reiniciar Jogo</button>
+
+    <hr>
+
+    <div id="status-jogo">
+        <p id="mensagem">Aguardando seu primeiro chute...</p>
+        <p id="tentativas-texto">Chances restantes: 3</p>
+    </div>
+
+    <script src="tema5.js"></script>
+</body>
+</html>
